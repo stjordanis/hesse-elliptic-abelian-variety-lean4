@@ -1,0 +1,16 @@
+{
+  "module": "HesseEllipticCurve.TeorthC103aHeilbronnWR",
+  "declarations_requested": [
+    "MathResearch.Wave18Tier1Closer.TeorthC103aWR.C_103a_world_record_certified"
+  ],
+  "export": "EXPORT_OK decls=1943 names=13443 levels=52 exprs=126879",
+  "export_ndjson_bytes": 7262565,
+  "export_ndjson_sha256": "8772ae572c9452c615c26d2564737b00227d90e13b424e11cdf04f03edfad1ca",
+  "nanoda_rc": 0,
+  "nanoda_seconds": 4.56,
+  "nanoda_checked_declarations": 1943,
+  "nanoda_peak_rss_kb": 30264,
+  "export_decls": 1943,
+  "nanoda_stdout": "Error: failed to open configuration file: Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n\nrun with `-h` or `--help` for help\nChecked 1943 declarations with no errors\n\tCommand being timed: \"<local-path> config.json\"\n\tUser time (seconds): 0.85\n\tSystem time (seconds): 0.03\n\tPercent of CPU this job got: 99%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.89\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 30264\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 9091\n\tVoluntary context switches: 1\n\tInvoluntary context switches: 1\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 8\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+  "wsl_stderr": ""
+}

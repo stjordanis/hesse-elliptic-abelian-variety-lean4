@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "The Fermat/Hesse cubic as an abelian variety in Lean 4 + Mathlib: a smooth proper integral group object over Spec K"
+message: "If you use this formalization, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Iordanis
+    given-names: Stylianos
+    affiliation: "National Technical University of Athens (NTUA)"
+    email: "stjordanis@mail.ntua.gr"
+    orcid: "https://orcid.org/0000-0002-1217-5591"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: Apache-2.0
+abstract: >-
+  A standalone Lean 4.33.1 + Mathlib v4.33.1 development constructing the Fermat/Hesse cubic
+  X^3 + Y^3 + Z^3 = 0 over the algebraic closure of Q as a group object in Over (Spec K),
+  with proper and smooth structure morphism, integral underlying scheme and positive dimension,
+  i.e. an explicit elliptic curve presented as an abelian variety. Includes a zero-Mathlib
+  algebraic core of the group law and a zero-Mathlib algebraic certificate for a
+  Heilbronn-triangle constant bound, both re-checked by the independent Rust kernel nanoda_bin.
+  0 sorry, 0 native_decide; axioms limited to propext, Classical.choice and Quot.sound.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - algebraic geometry
+  - elliptic curves
+  - abelian varieties
+  - group schemes
+  - Hesse cubic
+references:
+  - type: software
+    title: "Mathlib"
+    repository-code: "https://github.com/leanprover-community/mathlib4"
+    version: "v4.33.1"
+    license: Apache-2.0
+    authors:
+      - name: "The Mathlib Community"

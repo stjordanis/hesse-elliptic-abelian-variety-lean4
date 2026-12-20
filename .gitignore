@@ -1,0 +1,7 @@
+/.lake
+/lake-packages
+/build
+axioms.txt
+*.olean
+*.ilean
+*.trace

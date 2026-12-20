@@ -1,0 +1,45 @@
+name: verify-zero-sorry
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify SHA256SUMS.txt
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Source hygiene (0 sorry / admit / native_decide / axiom / unsafe)
+        run: python3 scripts/check_source_hygiene.py
+
+      - name: Install elan (toolchain pinned by lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Show toolchain
+        run: |
+          lean --version
+          lake --version
+
+      - name: Fetch prebuilt Mathlib cache
+        run: lake exe cache get
+
+      - name: Build (Lean 4.33.1 kernel)
+        run: lake build
+
+      - name: Axiom audit (only propext, Classical.choice, Quot.sound)
+        run: |
+          lake env lean AxiomAudit.lean | tee axioms.txt
+          python3 scripts/check_axioms.py axioms.txt

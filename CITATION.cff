@@ -8,8 +8,8 @@ authors:
     affiliation: "National Technical University of Athens (NTUA)"
     email: "stjordanis@mail.ntua.gr"
     orcid: "https://orcid.org/0000-0002-1217-5591"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.0.1"
+date-released: "2026-12-21"
 license: Apache-2.0
 abstract: >-
   A standalone Lean 4.33.1 + Mathlib v4.33.1 development constructing the Fermat/Hesse cubic

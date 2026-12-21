@@ -30,7 +30,7 @@ theorem HesseEllipticCurve.hesse_cubic_is_abelian_variety :
 
 | File | Lines | What it is | Imports |
 |---|---:|---|---|
-| [`HesseEllipticCurve/Mo389948AbelianPushforward.lean`](HesseEllipticCurve/Mo389948AbelianPushforward.lean) | 4,438 | The full scheme-theoretic construction: the graded ring and `Proj`, charts, `K`-points, the inverse and multiplication morphisms glued from chart-wise ring maps, the associativity proof (density argument on an integral scheme), `MonObj`/`GrpObj`, `IsProper`, `Smooth` (through Mathlib's `smooth_of_grpObj`), `IsIntegral`, the dimension bound, and the `mo-389948` mirror theorem `main` | `Mathlib` |
+| [`HesseEllipticCurve/Mo389948AbelianPushforward.lean`](HesseEllipticCurve/Mo389948AbelianPushforward.lean) | 4,459 | The full scheme-theoretic construction: the graded ring and `Proj`, charts, `K`-points, the inverse and multiplication morphisms glued from chart-wise ring maps, the associativity proof (density argument on an integral scheme), `MonObj`/`GrpObj`, `IsProper`, `Smooth` (through Mathlib's `smooth_of_grpObj`), `IsIntegral`, the dimension bound, and the `mo-389948` mirror theorem `main` | `Mathlib` |
 | [`HesseEllipticCurve/Showcase.lean`](HesseEllipticCurve/Showcase.lean) | 44 | Restates the geometric result as the single theorem `hesse_cubic_is_abelian_variety` (no new proof work) | the file above |
 | [`HesseEllipticCurve/HesseGroupLawKernelCore.lean`](HesseEllipticCurve/HesseGroupLawKernelCore.lean) | 260 | The polynomial and integral-domain core of the group law: 12 theorems (the curve is closed under both addition formulas, the two formulas agree projectively on overlaps, identity, inverse, the formulas cannot both vanish, associativity identities) | core Lean only |
 | [`HesseEllipticCurve/TeorthC103aHeilbronnWR.lean`](HesseEllipticCurve/TeorthC103aHeilbronnWR.lean) | 676 | A bonus: the finite algebraic certificate (facts F1–F5 and the scale arithmetic) behind a Heilbronn-triangle saving-exponent bound `C_103a ≥ 1/5558` for constant `103a` of [`teorth/optimizationproblems`](https://github.com/teorth/optimizationproblems) | core Lean only |
@@ -75,9 +75,10 @@ sha256sum -c SHA256SUMS.txt
 CI ([`.github/workflows/verify_zero_sorry.yml`](.github/workflows/verify_zero_sorry.yml)) runs all
 of these steps on every push and pull request.
 
-Lean options are set in `lakefile.toml` and match the local verification flags:
+Lean options are set in `lakefile.toml` and match both the default Lean typeclass-synthesis depth
+and the strict local verification flags:
 `autoImplicit=false`, `relaxedAutoImplicit=false`, `pp.unicode.fun=true`,
-`weak.linter.mathlibStandardSet=true`, `maxSynthPendingDepth=3`, `maxHeartbeats=200000`.
+`weak.linter.mathlibStandardSet=true`, `maxSynthPendingDepth=2`, `maxHeartbeats=200000`.
 
 ### Independent kernel check (Rust `nanoda_bin`)
 

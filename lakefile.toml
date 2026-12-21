@@ -1,5 +1,5 @@
 name = "hesse_elliptic_abelian_variety"
-version = "1.0.0"
+version = "1.0.1"
 keywords = ["math", "lean4", "mathlib", "algebraic-geometry", "elliptic-curves", "abelian-varieties", "group-schemes"]
 description = "The Fermat/Hesse cubic X^3 + Y^3 + Z^3 = 0 as a smooth proper integral group object over Spec K in Lean 4 + Mathlib"
 license = "Apache-2.0"
@@ -10,7 +10,7 @@ autoImplicit = false
 relaxedAutoImplicit = false
 pp.unicode.fun = true
 weak.linter.mathlibStandardSet = true
-maxSynthPendingDepth = 3
+maxSynthPendingDepth = 2
 maxHeartbeats = 200000
 
 [[require]]

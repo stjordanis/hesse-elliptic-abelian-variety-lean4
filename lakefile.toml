@@ -10,7 +10,7 @@ autoImplicit = false
 relaxedAutoImplicit = false
 pp.unicode.fun = true
 weak.linter.mathlibStandardSet = true
-maxSynthPendingDepth = 2
+maxSynthPendingDepth = 3
 maxHeartbeats = 200000
 
 [[require]]

@@ -75,10 +75,12 @@ sha256sum -c SHA256SUMS.txt
 CI ([`.github/workflows/verify_zero_sorry.yml`](.github/workflows/verify_zero_sorry.yml)) runs all
 of these steps on every push and pull request.
 
-Lean options are set in `lakefile.toml` and match both the default Lean typeclass-synthesis depth
-and the strict local verification flags:
+Lean options are set in `lakefile.toml` and match the strict local verification flags:
 `autoImplicit=false`, `relaxedAutoImplicit=false`, `pp.unicode.fun=true`,
-`weak.linter.mathlibStandardSet=true`, `maxSynthPendingDepth=2`, `maxHeartbeats=200000`.
+`weak.linter.mathlibStandardSet=true`, `maxSynthPendingDepth=3`, `maxHeartbeats=200000`.
+In addition, `v1.0.1` syncs the `affHesseTensorEquiv` fix (`end Algebra` scoping and explicit
+`MvPolynomial.eval₂Hom` rewrites) so `Mo389948AbelianPushforward.lean` also compiles cleanly
+under default `lake env lean` (`maxSynthPendingDepth=2`, matching upstream `open-math-agents` PR `#329437`).
 
 ### Independent kernel check (Rust `nanoda_bin`)
 

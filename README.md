@@ -51,6 +51,16 @@ search of that Mathlib revision, this repository gives the first **explicit prop
 group scheme of positive dimension** (an elliptic curve as an abelian variety) built on Mathlib.
 It is **not** part of Mathlib itself.
 
+## Community recognition
+
+On December 25, 2026, `@laurilehtinen` closed an independent Mathlib `4.33.1` Bosma–Lenstra
+projective Weierstrass elliptic curve construction on
+[`lefttosolve2/open-math-agents#326405`](https://github.com/lefttosolve2/open-math-agents/pull/326405)
+with a gracious cross-reference to `@stjordanis`'s merged Fermat/Hesse cubic proof (`#329437`) on
+upstream `main`. Having two distinct explicit projective group-scheme constructions of an elliptic
+curve over Mathlib provides a clean independent cross-check for the scheme-theoretic group-object
+infrastructure.
+
 ## What is proved, and what is not (epistemic classification)
 
 | Result | Classification |
